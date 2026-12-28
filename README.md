@@ -4,6 +4,8 @@
 
 Andrea Lelio Ciampolillo · 1.0.0 · preprint manuscript and Lean 4 code · December 2026
 
+Archived on Zenodo: [doi:10.5281/zenodo.25716251](https://doi.org/10.5281/zenodo.25716251) (all versions). Version 1.0.0 is [10.5281/zenodo.25716252](https://doi.org/10.5281/zenodo.25716252).
+
 [Paper](paper/twisted-square.pdf) ([LaTeX](paper/twisted-square.tex)) · [Citation](CITATION.cff) · [Licenses](NOTICE)
 
 ## Result

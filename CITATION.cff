@@ -3,6 +3,7 @@ message: "If you use this work, please cite it as below. It has not been peer re
 title: "Low spectrum and spectral gap of the three-dimensional SU(2) Wilson transfer matrix with 't Hooft twist at weak coupling: paper and Lean 4 code"
 type: software
 version: "1.0.0"
+doi: 10.5281/zenodo.25716251
 date-released: 2026-12-28
 repository-code: "https://github.com/Champoleello/wilson-twisted-square-lean"
 authors:
