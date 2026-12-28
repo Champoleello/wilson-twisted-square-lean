@@ -1,0 +1,15 @@
+prova.py
+A) k=0, tensore = -4 Hess log D punto per punto (20 impulsi, 3 colori): scarto massimo 7.1e-08 (derivate numeriche)
+B) griglia torta n,n,n a k=0: |tensore|*n = 1.3972 (n=8), 1.3724 (16), 1.3667 (32), 1.3656 (48)
+   classi, elemento 11 a n=48: Wilson contatto 0.1014, Wilson bolla 1.3446, FP contatto -0.4444, FP bolla -0.3362, Haar -0.6667
+C) reticolo torto n,n,2n, k ammessi: max |Pi|/m_k = 2.2468 (6) 2.0717 (8) 1.8761 (12) 1.7654 (16) 1.6399 (24)
+ordinario.py (fondo nullo, modi zero esclusi)
+   max |Pi|/m_k = 1.7195 (6) 1.6256 (8) 1.5329 (12) 1.4714 (16) 1.3950 (24)
+   togliendo una sola classe, il minimo di |.|/m_k al primo impulso cresce: 0.462 0.486 0.535 0.584 0.683
+dispari.py
+griglia torta, n dispari e n,n,4n: max |Pi|/m_k su k minimi
+5 10 1.6554
+7 14 1.6158
+9 18 1.5912
+6 24 1.6308
+8 32 1.601

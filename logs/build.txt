@@ -1,0 +1,184 @@
+✔ [2928/2944] Built P4Uniform.TLady (19s)
+✔ [2931/2944] Built P4Uniform.Strips (21s)
+✔ [2932/2945] Built P4Uniform.TWeitz (21s)
+✔ [2933/2945] Built P4Uniform.TopEig (25s)
+✔ [2934/2952] Built P4Uniform.OpNorm (4.7s)
+✔ [2937/2952] Built P4Uniform.Curl (8.0s)
+✔ [2938/2952] Built P4Uniform.TQuat (11s)
+✔ [2939/2952] Built P4Uniform.KernelOp (10s)
+✔ [2940/2952] Built P4Uniform.Insertion (8.9s)
+✔ [2941/2952] Built P4Uniform.Scalar (6.4s)
+✔ [2942/2977] Built P4Uniform.GSob (6.1s)
+⚠ [3012/3033] Built P4Uniform.TTorus (4.7s)
+warning: P4Uniform/TTorus.lean:51:44: This simp argument is unused:
+warning: P4Uniform/TTorus.lean:51:85: This simp argument is unused:
+✔ [3014/3033] Built P4Uniform.TFour (5.6s)
+✔ [3016/3033] Built P4Uniform.Tree (7.7s)
+✔ [3017/3033] Built P4Uniform.Perron (11s)
+⚠ [3020/3039] Built P4Uniform.TCurv (10s)
+warning: P4Uniform/TCurv.lean:71:0: automatically included section variable(s) unused in theorem `P4.Ts_im`:
+✔ [3021/3040] Built P4Uniform.ZTrc (8.1s)
+⚠ [3022/3040] Built P4Uniform.VPoin (10s)
+warning: P4Uniform/VPoin.lean:145:152: This simp argument is unused:
+✔ [3023/3041] Built P4Uniform.Comparison (22s)
+✔ [3024/3046] Built P4Uniform.ZCyc (4.4s)
+✔ [3031/3087] Built P4Uniform.TStat (6.5s)
+✔ [3136/3197] Built P4Uniform.GNorm (9.5s)
+⚠ [3137/3197] Built P4Uniform.Spectral (5.1s)
+warning: P4Uniform/Spectral.lean:142:19: This simp argument is unused:
+✔ [3149/3201] Built P4Uniform.Laplace (4.6s)
+✔ [3150/3209] Built P4Uniform.EntGauss (3.6s)
+✔ [3151/3209] Built P4Uniform.Mehler (6.1s)
+✔ [3152/3219] Built P4Uniform.GSup (10s)
+✔ [3153/3223] Built P4Uniform.Mixed (17s)
+✔ [3154/3223] Built P4Uniform.MehlerForm (7.2s)
+✔ [3155/3223] Built P4Uniform.TTree (8.7s)
+✔ [3156/3223] Built P4Uniform.Cube (11s)
+✔ [3157/3223] Built P4Uniform.ChDet (11s)
+✔ [3158/3233] Built P4Uniform.Taylor (10s)
+✔ [3166/3248] Built P4Uniform.ZFock (3.6s)
+⚠ [3167/3248] Built P4Uniform.ZCount (4.6s)
+warning: P4Uniform/ZCount.lean:94:55: Variable name `x0` is not explicitly referenced.
+⚠ [3169/3248] Built P4Uniform.TMain (26s)
+warning: P4Uniform/TMain.lean:48:45: Variable name `ha` is not explicitly referenced.
+warning: P4Uniform/TMain.lean:49:32: Variable name `has` is not explicitly referenced.
+warning: P4Uniform/TMain.lean:49:52: Variable name `hps` is not explicitly referenced.
+warning: P4Uniform/TMain.lean:49:75: Variable name `hp` is not explicitly referenced.
+✔ [3170/3248] Built P4Uniform.Main (21s)
+✔ [3171/3248] Built P4Uniform.EntStep (48s)
+✔ [3172/3248] Built P4Uniform.Normalizer (6.7s)
+✔ [3173/3248] Built P4Uniform.EntOne (5.6s)
+✔ [3174/3248] Built P4Uniform.EntModel (8.8s)
+✔ [3175/3248] Built P4Uniform.EntSmooth (11s)
+✔ [3176/3248] Built P4Uniform.EntGap (5.9s)
+✔ [3177/3248] Built P4Uniform.EntShift (3.1s)
+✔ [3178/3248] Built P4Uniform.EntComp (2.0s)
+✔ [3179/3248] Built P4Uniform.EntFlow (3.1s)
+✔ [3180/3248] Built P4Uniform.EntAvg (3.8s)
+✔ [3181/3248] Built P4Uniform.Wilson (19s)
+⚠ [3182/3248] Built P4Uniform.EntBase (3.6s)
+warning: P4Uniform/EntBase.lean:33:42: Variable name `mF` is not explicitly referenced.
+✔ [3183/3248] Built P4Uniform.Haar (4.5s)
+✔ [3184/3248] Built P4Uniform.Transfer (10s)
+✔ [3185/3248] Built P4Uniform.Fibre (3.5s)
+✔ [3186/3248] Built P4Uniform.Bridge (8.7s)
+✔ [3187/3248] Built P4Uniform.Schur (13s)
+✔ [3188/3248] Built P4Uniform.Group (21s)
+⚠ [3189/3248] Built P4Uniform.GQuat (16s)
+warning: P4Uniform/GQuat.lean:282:33: Variable name `hp` is not explicitly referenced.
+✔ [3190/3248] Built P4Uniform.Cut (22s)
+⚠ [3191/3248] Built P4Uniform.UUniq (9.9s)
+warning: P4Uniform/UUniq.lean:66:72: Variable name `hr` is not explicitly referenced.
+⚠ [3192/3248] Built P4Uniform.UOrb (7.9s)
+warning: P4Uniform/UOrb.lean:85:0: automatically included section variable(s) unused in theorem `P4.Tor.measurable_ou`:
+⚠ [3193/3248] Built P4Uniform.GLine (23s)
+warning: P4Uniform/GLine.lean:48:68: Variable name `hx` is not explicitly referenced.
+warning: P4Uniform/GLine.lean:48:81: Variable name `hy` is not explicitly referenced.
+warning: P4Uniform/GLine.lean:48:94: Variable name `hw` is not explicitly referenced.
+⚠ [3194/3248] Built P4Uniform.YSpread (14s)
+warning: P4Uniform/YSpread.lean:193:0: automatically included section variable(s) unused in theorem `P4.Tor.dir0`:
+warning: P4Uniform/YSpread.lean:206:0: automatically included section variable(s) unused in theorem `P4.Tor.dir1`:
+warning: P4Uniform/YSpread.lean:217:0: automatically included section variable(s) unused in theorem `P4.Tor.dir2`:
+✔ [3195/3248] Built P4Uniform.GField (11s)
+✔ [3196/3248] Built P4Uniform.EntSmall (99s)
+✔ [3197/3248] Built P4Uniform.Invariant (38s)
+⚠ [3198/3248] Built P4Uniform.YTrans (14s)
+warning: P4Uniform/YTrans.lean:107:0: automatically included section variable(s) unused in theorem `P4.Tor.cd_nonneg`:
+✔ [3199/3248] Built P4Uniform.EntLimit (15s)
+✔ [3200/3248] Built P4Uniform.Gap (24s)
+⚠ [3201/3248] Built P4Uniform.YComb (30s)
+warning: P4Uniform/YComb.lean:23:0: automatically included section variable(s) unused in theorem `P4.Tor.L1_nonneg`:
+warning: P4Uniform/YComb.lean:24:0: automatically included section variable(s) unused in theorem `P4.Tor.L2_nonneg`:
+warning: P4Uniform/YComb.lean:25:0: automatically included section variable(s) unused in theorem `P4.Tor.L3_nonneg`:
+warning: P4Uniform/YComb.lean:88:0: automatically included section variable(s) unused in theorem `P4.Tor.one_L1`:
+warning: P4Uniform/YComb.lean:91:0: automatically included section variable(s) unused in theorem `P4.Tor.one_L2`:
+warning: P4Uniform/YComb.lean:94:0: automatically included section variable(s) unused in theorem `P4.Tor.one_L3`:
+warning: P4Uniform/YComb.lean:144:0: automatically included section variable(s) unused in theorem `P4.Tor.L1_ga`:
+warning: P4Uniform/YComb.lean:145:0: automatically included section variable(s) unused in theorem `P4.Tor.L2_ga`:
+warning: P4Uniform/YComb.lean:146:0: automatically included section variable(s) unused in theorem `P4.Tor.L3_ga`:
+✔ [3202/3248] Built P4Uniform.EntCut (30s)
+✔ [3203/3248] Built P4Uniform.Kernel (16s)
+⚠ [3204/3248] Built P4Uniform.GNewton (41s)
+warning: P4Uniform/GNewton.lean:49:38: This simp argument is unused:
+warning: P4Uniform/GNewton.lean:63:31: Variable name `ha` is not explicitly referenced.
+warning: P4Uniform/GNewton.lean:63:44: Variable name `hb` is not explicitly referenced.
+warning: P4Uniform/GNewton.lean:63:92: Variable name `ht` is not explicitly referenced.
+warning: P4Uniform/GNewton.lean:232:72: Variable name `h2` is not explicitly referenced.
+⚠ [3205/3248] Built P4Uniform.YSum (14s)
+warning: P4Uniform/YSum.lean:41:0: automatically included section variable(s) unused in theorem `P4.Tor.Q0_nonneg`:
+warning: P4Uniform/YSum.lean:42:0: automatically included section variable(s) unused in theorem `P4.Tor.Q1_nonneg`:
+warning: P4Uniform/YSum.lean:82:0: automatically included section variable(s) unused in theorem `P4.Tor.dd_nonneg`:
+warning: P4Uniform/YSum.lean:85:0: automatically included section variable(s) unused in theorem `P4.Tor.dd_01`:
+warning: P4Uniform/YSum.lean:87:0: automatically included section variable(s) unused in theorem `P4.Tor.dd_02`:
+warning: P4Uniform/YSum.lean:89:0: automatically included section variable(s) unused in theorem `P4.Tor.dd_12`:
+warning: P4Uniform/YSum.lean:93:0: automatically included section variable(s) unused in theorem `P4.Tor.Fd_symm`:
+warning: P4Uniform/YSum.lean:157:0: automatically included section variable(s) unused in theorem `P4.Tor.lay_id`:
+✔ [3206/3248] Built P4Uniform.Modes (7.8s)
+✔ [3207/3248] Built P4Uniform.EntP4 (14s)
+✔ [3208/3248] Built P4Uniform.Transport (5.1s)
+✔ [3209/3248] Built P4Uniform.YGauge (10s)
+✔ [3210/3248] Built P4Uniform.ExGau (7.0s)
+✔ [3211/3248] Built P4Uniform.GMin (18s)
+✔ [3212/3248] Built P4Uniform.Second (8.2s)
+✔ [3213/3248] Built P4Uniform.ExCub (5.9s)
+✔ [3214/3248] Built P4Uniform.GapFormula (3.0s)
+✔ [3215/3248] Built P4Uniform.Eigen (9.6s)
+✔ [3216/3248] Built P4Uniform.GExt (11s)
+⚠ [3217/3248] Built P4Uniform.ExSup (22s)
+warning: P4Uniform/ExSup.lean:15:28: Variable name `σ0` is not explicitly referenced.
+warning: P4Uniform/ExSup.lean:64:49: Variable name `A0` is not explicitly referenced.
+⚠ [3218/3248] Built P4Uniform.GThm (9.7s)
+warning: P4Uniform/GThm.lean:143:24: Variable name `j` is not explicitly referenced.
+warning: P4Uniform/GThm.lean:144:59: Variable name `j` is not explicitly referenced.
+warning: P4Uniform/GThm.lean:145:57: Variable name `i` is not explicitly referenced.
+✔ [3219/3248] Built P4Uniform.ExNorm (11s)
+✔ [3220/3248] Built P4Uniform.ChLin (4.1s)
+✔ [3221/3248] Built P4Uniform.ChHaar (5.5s)
+✔ [3222/3248] Built P4Uniform.ZNorm (10s)
+✔ [3223/3248] Built P4Uniform.UGeo (4.2s)
+✔ [3224/3248] Built P4Uniform.UChart (4.1s)
+⚠ [3225/3248] Built P4Uniform.UExact (8.5s)
+warning: P4Uniform/UExact.lean:142:0: automatically included section variable(s) unused in theorem `P4.Tor.region_meas`:
+warning: P4Uniform/UExact.lean:330:0: automatically included section variable(s) unused in theorem `P4.Tor.ou_none`:
+⚠ [3226/3248] Built P4Uniform.UFac (5.0s)
+warning: P4Uniform/UFac.lean:17:0: automatically included section variable(s) unused in theorem `P4.Tor.zero_Bd`:
+warning: P4Uniform/UFac.lean:46:37: Variable name `hD` is not explicitly referenced.
+warning: P4Uniform/UFac.lean:46:63: Variable name `ha` is not explicitly referenced.
+warning: P4Uniform/UFac.lean:212:0: automatically included section variable(s) unused in theorem `P4.Tor.zc_coe`:
+✔ [3227/3248] Built P4Uniform.VAdm (15s)
+⚠ [3228/3248] Built P4Uniform.UEnd (4.1s)
+warning: P4Uniform/UEnd.lean:23:0: automatically included section variable(s) unused in theorem `P4.Tor.rb_rc`:
+warning: P4Uniform/UEnd.lean:24:0: automatically included section variable(s) unused in theorem `P4.Tor.rc_rb`:
+warning: P4Uniform/UEnd.lean:26:0: automatically included section variable(s) unused in theorem `P4.Tor.gU_rb`:
+warning: P4Uniform/UEnd.lean:29:0: automatically included section variable(s) unused in theorem `P4.Tor.fl_rb`:
+warning: P4Uniform/UEnd.lean:74:49: This simp argument is unused:
+warning: P4Uniform/UEnd.lean:125:83: This simp argument is unused:
+⚠ [3229/3248] Built P4Uniform.VJoin (2.0s)
+warning: P4Uniform/VJoin.lean:49:25: Variable name `hs` is not explicitly referenced.
+✔ [3230/3248] Built P4Uniform.YJoin (2.5s)
+⚠ [3231/3248] Built P4Uniform.ZSob (14s)
+warning: P4Uniform/ZSob.lean:93:0: automatically included section variable(s) unused in theorem `P4.Tor.sc_abs`:
+✔ [3232/3248] Built P4Uniform.ZWhite (3.2s)
+✔ [3233/3248] Built P4Uniform.ZGau (3.6s)
+✔ [3234/3248] Built P4Uniform.ZDft (3.8s)
+✔ [3235/3248] Built P4Uniform.ZDet (3.4s)
+✔ [3236/3248] Built P4Uniform.ZTim (2.2s)
+✔ [3237/3248] Built P4Uniform.ZAct (38s)
+⚠ [3238/3248] Built P4Uniform.ZCub (2.9s)
+warning: P4Uniform/ZCub.lean:180:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+✔ [3239/3248] Built P4Uniform.ZJac (5.1s)
+⚠ [3240/3248] Built P4Uniform.ZPt (3.9s)
+warning: P4Uniform/ZPt.lean:36:0: automatically included section variable(s) unused in theorem `P4.Tor.four_links`:
+⚠ [3241/3248] Built P4Uniform.ZSlice (4.0s)
+warning: P4Uniform/ZSlice.lean:63:0: automatically included section variable(s) unused in theorem `P4.Tor.asm_mp`:
+warning: P4Uniform/ZSlice.lean:160:0: automatically included section variable(s) unused in theorem `P4.Tor.ti_int`:
+✔ [3242/3248] Built P4Uniform.ZInt (5.6s)
+✔ [3243/3248] Built P4Uniform.ZTail (5.9s)
+⚠ [3244/3248] Built P4Uniform.ZLow (7.5s)
+warning: P4Uniform/ZLow.lean:94:0: automatically included section variable(s) unused in theorem `P4.Tor.Bl_sub`:
+⚠ [3245/3248] Built P4Uniform.ZMain (3.6s)
+warning: P4Uniform/ZMain.lean:19:61: Variable name `hj` is not explicitly referenced.
+✔ [3246/3248] Built P4Uniform.ZLev (7.3s)
+✔ [3247/3248] Built P4Uniform.ZThm (16s)
+✔ [3248/3248] Built P4Uniform.ZSpec (6.7s)
+Build completed successfully (3248 jobs).

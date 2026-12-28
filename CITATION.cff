@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It has not been peer reviewed."
+title: "Low spectrum and spectral gap of the three-dimensional SU(2) Wilson transfer matrix with 't Hooft twist at weak coupling: paper and Lean 4 code"
+type: software
+version: "1.0.0"
+date-released: 2026-12-28
+repository-code: "https://github.com/Champoleello/wilson-twisted-square-lean"
+authors:
+  - family-names: "Ciampolillo"
+    given-names: "Andrea Lelio"
+    affiliation: "University of Turin, Italy"
+license: Apache-2.0
+abstract: >-
+  The low spectrum of the transfer matrix of three-dimensional SU(2) Wilson lattice gauge theory on an n x n
+  periodic square with one unit of 't Hooft twist, at weak coupling. Theorem A (beta >= n^(4/3+eps), n even) is
+  proved on paper only. Theorem B (beta >= C n^5) is verified in Lean 4 by a different proof. The gap is a
+  finite-size effect. This is not a proof of the Yang-Mills mass gap. Proofs, code and text were produced with
+  generative AI under the author's direction. No expert has reviewed them.
+keywords:
+  - "SU(2) lattice gauge theory"
+  - "lattice gauge theory"
+  - "Wilson action"
+  - "'t Hooft twist"
+  - "twisted boundary conditions"
+  - "transfer matrix"
+  - "spectral gap"
+  - "weak coupling"
+  - "three-dimensional Yang–Mills theory"
+  - "finite volume"
+  - "mathematical physics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"

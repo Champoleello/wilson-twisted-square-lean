@@ -1,0 +1,65 @@
+{
+  "title": "Low spectrum and spectral gap of the three-dimensional SU(2) Wilson transfer matrix with 't Hooft twist at weak coupling: paper and Lean 4 code",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Ciampolillo, Andrea Lelio",
+      "affiliation": "University of Turin"
+    }
+  ],
+  "description": "<p>Version 1.0.0. A manuscript (paper/twisted-square.pdf) and Lean 4 source code (115 modules), with verification logs and numerical check scripts.</p><p>The work concerns the transfer matrix of SU(2) lattice gauge theory with the Wilson action in three dimensions, on an n × n periodic square with one unit of 't Hooft magnetic twist, at weak coupling. Its low spectrum, with multiplicities, is that of a free field with twisted momenta: n log(λ_0/λ_j) → E_j for every fixed level j. The first excited group has four states at energy π/n. There are two theorems with different thresholds and different degrees of verification.</p><ul><li>Theorem A, on paper only: the limit holds uniformly for β ≥ n^(4/3+ε), for every ε &gt; 0, n even. The proof has been read by two AI systems and by no expert. No step of it is verified in Lean.</li><li>Theorem B, verified in Lean: for β ≥ C n^5 and n of any parity, with C depending on the energy cutoff, the number of eigenvalues below each fixed energy equals that of the free levels, and the spectral gap follows. The formal proof is different and more elementary, and does not certify any step of the proof of Theorem A.</li></ul><p>In both regimes the physical side n/β tends to zero, and the gap is a finite-size effect of the twisted boundary condition. This is not a continuum limit and not a result in dimension four. This record does not prove the Yang-Mills mass gap.</p><p>What is new and what is not. The leading energies are known from perturbation theory (García Pérez, González-Arroyo, Koren and Okawa, arXiv:1211.0807 and arXiv:1807.03481). The nearest text we know is the manuscript of Sussman and Alpöge (YM3_II, revision 3932084). For sides that are powers of a large odd integer it states bounds on the first energy for all β ≥ n/c_0, a much larger range than here, and the same leading values in the limit of small physical side, conditional on a hypothesis on Hessians. Misumi (arXiv:2612.00849) treats a four-dimensional model with twist at a fixed number of sites. What is proposed here is a proof without that hypothesis, for all large even sides (Theorem A) or all large sides (Theorem B), for every fixed level with its multiplicity, and the Lean verification of Theorem B. We read the statements of these works and did not verify their proofs. We did not find these statements elsewhere in a search made between 26 and 28 December 2026, which is not a proof of novelty. No optimality is claimed and the constants are not explicit.</p><p>Use of generative AI. AI use in this work is substantial and affects every part of it. The mathematical proofs, the Lean code, the scripts, the manuscript and the documentation were produced with generative AI systems, Astra 6.3 and Claude Opus 5.6, under the direction of the author.</p><ul><li>The argument for Theorem A was produced in a series of notes by both systems. The part that leads to the exponent 4/3 comes from Astra 6.3. Claude Opus 5.6 checked it and wrote the text, and a separate session of the same model read it once. Agents of Astra 6.2 then read the whole text once and asked for corrections, and one of them checked the corrections.</li><li>Claude Opus 5.6 wrote and compiled the Lean code for Theorem B. One agent of Astra 6.2 compared the formal definitions and statements with the paper and found that they agree. It did not recompile the code.</li></ul><p>The author is an undergraduate physics student and not a specialist in this field. The author managed the AI systems, directed them where possible, and checked the output by comparing the systems with one another. The AI systems are not authors. The author takes responsibility for the content.</p><p>Verification status. The formal statements depend only on the standard axioms of Lean. The code was compiled only by the AI system that wrote it. Lean does not check whether the formal statements express the intended mathematics, or the comparison with earlier work. No expert has reviewed this work, and it has not been peer reviewed.</p><p>Related records by the same author: doi:10.5281/zenodo.25634925 (open cubes at weak coupling) and doi:10.5281/zenodo.25632166 (conditional spectral gap in Lean).</p><p>Licenses. Software: Apache-2.0. Manuscript (paper/): CC BY 4.0.</p>",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "SU(2) lattice gauge theory",
+    "lattice gauge theory",
+    "Wilson action",
+    "'t Hooft twist",
+    "twisted boundary conditions",
+    "transfer matrix",
+    "spectral gap",
+    "weak coupling",
+    "three-dimensional Yang–Mills theory",
+    "finite volume",
+    "mathematical physics",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.25634925"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.25632166"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2612.00849"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1211.0807"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1807.03481"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/3932084/YM3/YM3_II.pdf"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.25294723"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://github.com/pmaronow/3d-ym-torus"
+    }
+  ]
+}

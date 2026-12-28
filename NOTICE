@@ -1,0 +1,20 @@
+Low spectrum and spectral gap of the three-dimensional SU(2) Wilson transfer matrix with 't Hooft twist at weak coupling: paper and Lean 4 code
+Version 1.0.0
+
+Copyright 2026 Andrea Lelio Ciampolillo
+
+The software (the Lean files, the scripts and logs in checks/ and logs/, and the
+build configuration) is licensed under the Apache License, Version 2.0. See LICENSE.
+
+The manuscript (paper/twisted-square.tex, paper/twisted-square.pdf) is separate from
+the software license. It is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+See paper/LICENSE and https://creativecommons.org/licenses/by/4.0/.
+
+67 of the 115 Lean modules are copied unchanged from
+https://github.com/Champoleello/wilson-open-cube-lean (same author, Apache-2.0).
+
+The proofs, code, scripts and manuscript were produced with generative AI under
+the author's direction, as described in README.md.
+
+Mathlib is a build dependency and is not included here. It has its own license.

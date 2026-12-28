@@ -1,0 +1,5 @@
+'P4.Tor.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P4.Tor.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P4.Tor.exists_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P4.Tor.Zp_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P4.Tor.five_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
